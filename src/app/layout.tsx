@@ -15,6 +15,7 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.michellekaplan.dev"),
   title: "Michelle Kaplan — Curious by nature. Creative by code.",
   description:
     "A personal playground exploring code, AI, creativity, and connected technology.",
