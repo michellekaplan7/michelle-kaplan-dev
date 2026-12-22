@@ -753,7 +753,7 @@
 }
 
 .photo-collage {
-  height: 300px;
+  height: 330px;
   position: relative;
 }
 
@@ -781,7 +781,7 @@
 
 .photo-camera {
   background: linear-gradient(145deg, #d8c7b1, #a68b70 45%, #e7d9c5);
-  left: 2%;
+  left: 0;
   top: 22px;
   transform: rotate(-9deg);
   color: #fff;
@@ -789,16 +789,16 @@
 
 .photo-sun {
   background: linear-gradient(160deg, #f8d67c, #f3a86f 48%, #779b82);
-  left: 28%;
-  top: 63px;
+  left: 19%;
+  top: 100px;
   transform: rotate(7deg);
   color: #fff;
 }
 
 .photo-dog {
   background: linear-gradient(145deg, #e9d5b6, #c28d60 55%, #738f5e);
-  left: 49%;
-  top: 7px;
+  left: 38%;
+  top: 0;
   transform: rotate(-5deg);
   color: #fff;
 }
@@ -806,9 +806,39 @@
 .photo-blue {
   background: linear-gradient(145deg, #9bc4d5, #e6d3a7 50%, #577f70);
   right: 0;
-  top: 82px;
+  top: 108px;
   transform: rotate(8deg);
   color: #fff;
+}
+
+.photo-card img {
+  object-fit: cover;
+}
+
+.photo-sun img {
+  object-position: left center;
+}
+
+.photo-dog img {
+  object-position: left center;
+}
+
+.photo-blue img {
+  object-position: center 72%;
+}
+
+/* Keeps the caption readable over the photo */
+.photo-card::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, #14201acc);
+}
+
+.photo-card span,
+.photo-card b {
+  position: relative;
+  z-index: 1;
 }
 
 .collage-doodle {
@@ -1046,7 +1076,7 @@
     gap: 20px;
   }
   .photo-collage {
-    height: 260px;
+    height: 300px;
   }
   .photo-card {
     height: 175px;
@@ -1098,11 +1128,43 @@
   .photo-card {
     width: 46%;
   }
+}
+
+/* Collage too narrow for a row: scatter the photos two by two */
+@media (max-width: 520px), (min-width: 701px) and (max-width: 900px) {
+  .photo-collage {
+    --card-height: 210px;
+    height: calc(2 * var(--card-height) + 50px);
+  }
+  .photo-card {
+    width: 46%;
+    height: var(--card-height);
+  }
+  .photo-camera {
+    left: 1%;
+    top: 8px;
+  }
   .photo-sun {
-    left: 24%;
+    left: 3%;
+    top: calc(var(--card-height) + 26px);
   }
   .photo-dog {
-    left: 47%;
+    left: 50%;
+    top: 0;
+  }
+  .photo-blue {
+    right: 1%;
+    top: calc(var(--card-height) + 20px);
+  }
+  .collage-doodle {
+    right: -2%;
+    top: -34px;
+  }
+}
+
+@media (max-width: 520px) {
+  .photo-collage {
+    --card-height: 175px;
   }
 }
 
@@ -1173,6 +1235,48 @@
   font-size: 13px;
   font-weight: 700;
   color: var(--ink);
+}
+
+.quick-fact-resume {
+  grid-column: 1 / -1;
+  justify-items: start;
+  gap: 8px;
+}
+
+.resume-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.resume-link i {
+  font-style: normal;
+  transition: transform 0.2s ease;
+}
+
+.resume-link:hover {
+  transform: rotate(-2deg) translateY(-2px);
+  background: var(--peach);
+}
+
+.resume-link:hover i {
+  transform: translate(2px, -2px);
+}
+
+.resume-link:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 3px;
 }
 
 /* Profile photo stage */

@@ -56,13 +56,15 @@ const toolbox = [
   "React",
   "React Hooks",
   "Next.js",
+  "Ember.js",
   "HTML",
   "CSS / SASS",
-  "Accessibility (a11y)",
+  "Accessibility",
   "Test-Driven Development",
   "Unit & Integration Testing",
   "Human-Centered Design",
-  "APIs & AI (exploring)",
+  "Figma",
+  "APIs & AI",
 ];
 
 const quickFacts = [
@@ -101,6 +103,19 @@ export default function AboutPage() {
                 <b>{fact.value}</b>
               </div>
             ))}
+            <div className="quick-fact quick-fact-resume">
+              <span>The paper trail</span>
+              <a
+                className="resume-link"
+                href="/michelle-kaplan-resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="See my résumé (PDF, opens in a new tab)"
+              >
+                See my résumé
+                <i aria-hidden="true">↗</i>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -128,9 +143,7 @@ export default function AboutPage() {
       {/* Story */}
       <section className="story-section wrap">
         <div className="story-label">
-          <p className="eyebrow">
-            The short version <span>↘</span>
-          </p>
+          <p className="eyebrow">The journey here</p>
           <h2>
             My story<span className="coral">.</span>
           </h2>

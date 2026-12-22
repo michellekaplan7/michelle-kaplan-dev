@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -136,20 +137,40 @@ export default function Home() {
           aria-label="A collage of things that inspire me"
         >
           <div className="photo-card photo-camera">
+            <Image
+              src="/mosaic-face.jpg"
+              alt="Close-up of a weathered sculpted face surrounded by colorful mosaic tiles"
+              fill
+              sizes="(max-width: 700px) 46vw, 300px"
+            />
             <span>LOOK CLOSER</span>
-            <b>◎</b>
           </div>
           <div className="photo-card photo-sun">
+            <Image
+              src="/red-rocks.jpg"
+              alt="Red Rocks, Colorado. Red sandstone rock formation glowing orange beneath a blue, cloud-streaked sky"
+              fill
+              sizes="(max-width: 700px) 60vw, 400px"
+            />
             <span>OUTSIDE IS NICE</span>
-            <b>☼</b>
           </div>
           <div className="photo-card photo-dog">
+            <Image
+              src="/chicken-crossing-road.jpg"
+              alt="A russet hen with a bright red comb strutting across a sunny gravel path"
+              fill
+              sizes="(max-width: 700px) 46vw, 300px"
+            />
             <span>GOOD COMPANY</span>
-            <b>♡</b>
           </div>
           <div className="photo-card photo-blue">
+            <Image
+              src="/cliffs-of-moher.jpg"
+              alt="Pink wildflowers on a grassy clifftop, with sea cliffs and the ocean beyond"
+              fill
+              sizes="(max-width: 700px) 46vw, 300px"
+            />
             <span>TAKE THE SCENIC ROUTE</span>
-            <b>↗</b>
           </div>
           <span className="collage-doodle">✳</span>
         </div>
