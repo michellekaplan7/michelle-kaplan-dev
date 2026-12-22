@@ -11,8 +11,6 @@ export function SiteHeader({ active = "home" }: SiteHeaderProps) {
         michellekaplan<span>.dev</span>
       </Link>
       <nav aria-label="Main navigation">
-        <Link href="/#playground">Playground</Link>
-        <Link href="/#ai-lab">Lab</Link>
         <Link
           href="/about"
           className={active === "about" ? "is-active" : undefined}
@@ -20,7 +18,8 @@ export function SiteHeader({ active = "home" }: SiteHeaderProps) {
         >
           About
         </Link>
-        <Link href="/#archive">Archive</Link>
+        <Link href="/#ai-lab">Lab</Link>
+        <Link href="/#playground">Playground</Link>
       </nav>
       <a
         className="github-link"

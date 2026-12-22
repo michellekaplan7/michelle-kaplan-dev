@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Image from "next/image";
 import { AboutFunCard } from "@/components/AboutFunCard";
+import { ContactCta } from "@/components/ContactCta";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
@@ -76,7 +77,7 @@ export default function AboutPage() {
     <main id="top">
       <SiteHeader active="about" />
 
-      {/* Intro + Profile Photo Placeholder */}
+      {/* Intro + Profile Photo */}
       <section className="about-hero wrap">
         <div className="about-hero-copy">
           <div className="eyebrow">
@@ -107,23 +108,17 @@ export default function AboutPage() {
           <div className="profile-blob profile-blob-one" aria-hidden="true" />
           <div className="profile-blob profile-blob-two" aria-hidden="true" />
           <figure className="profile-frame">
-            <div className="profile-avatar" aria-label="Profile photo placeholder">
-              <div className="profile-avatar-circle" aria-hidden="true">
-                <span>m</span>
-                <b>k</b>
-              </div>
-              <span className="profile-avatar-hint">
-                Drop your photo in <code>public/</code>
-              </span>
-            </div>
-            <figcaption className="profile-caption">
-              <span>PROFILE_PHOTO.JPG</span>
-              <span>PLACEHOLDER</span>
-            </figcaption>
+            <Image
+              className="profile-photo"
+              src="/michelle-kaplan.jpg"
+              alt="Michelle Kaplan smiling in front of a wall of bright pink bougainvillea"
+              width={1200}
+              height={1260}
+              sizes="300px"
+              loading="eager"
+              fetchPriority="high"
+            />
           </figure>
-          <span className="profile-sticker" aria-hidden="true">
-            Say hi!
-          </span>
           <span className="profile-spark" aria-hidden="true">
             ✳
           </span>
@@ -223,32 +218,8 @@ export default function AboutPage() {
         </ul>
       </section>
 
-      {/* CTA Banner */}
-      <section className="about-cta wrap">
-        <div>
-          <p className="eyebrow">Open to ideas & collaborations</p>
-          <h2>
-            Let’s build something
-            <br />
-            together<span className="coral">.</span>
-          </h2>
-          <p>
-            Whether you want to talk code, swap creative AI ideas, or just say
-            hello—I’m always glad to connect.
-          </p>
-        </div>
-        <div className="about-cta-actions">
-          <Link className="button button-dark" href="/#playground">
-            Explore the playground <span>↘</span>
-          </Link>
-          <a
-            className="button button-outline"
-            href="mailto:hello@michellekaplan.dev?subject=Let's%20build%20something!"
-          >
-            Say hello <span>↗</span>
-          </a>
-        </div>
-      </section>
+      {/* CTA + contact form */}
+      <ContactCta />
 
       <SiteFooter />
     </main>

@@ -114,49 +114,52 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="playground-section wrap section-space" id="playground">
-        <div className="section-intro">
-          <p className="eyebrow">
-            A collection of curiosities <span>↘</span>
-          </p>
+      <section className="about-section wrap section-space" id="about">
+        <div className="about-copy">
+          <p className="eyebrow">Beyond the browser</p>
           <h2>
-            The playground<span className="coral">.</span>
+            A little more
+            <br />
+            human<span className="coral">.</span>
           </h2>
           <p>
-            Experiments, ideas, and little things that make the internet more
-            interesting. Some useful. Some just for fun.
+            When I’m not exploring what technology can do, I’m probably taking
+            photos, spending time with favorite people, playing with dogs, or
+            finding a new reason to be curious.
           </p>
+          <Link className="text-link" href="/about">
+            A little more about me <b>↗</b>
+          </Link>
         </div>
-        <div className="experiment-grid">
-          {experiments.map((item) => (
-            <a
-              className={`experiment-card ${item.className}`}
-              href={item.href}
-              key={item.number}
-            >
-              <div className="card-top">
-                <span>{item.number} / EXPERIMENT</span>
-                <span className="card-arrow">↗</span>
-              </div>
-              <div className="card-art" aria-hidden="true">
-                <span>{item.symbol}</span>
-              </div>
-              <div className="card-bottom">
-                <p className="card-tag">{item.tag}</p>
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
-                <span className="text-link">
-                  Explore <b>↗</b>
-                </span>
-              </div>
-            </a>
-          ))}
+        <div
+          className="photo-collage"
+          aria-label="A collage of things that inspire me"
+        >
+          <div className="photo-card photo-camera">
+            <span>LOOK CLOSER</span>
+            <b>◎</b>
+          </div>
+          <div className="photo-card photo-sun">
+            <span>OUTSIDE IS NICE</span>
+            <b>☼</b>
+          </div>
+          <div className="photo-card photo-dog">
+            <span>GOOD COMPANY</span>
+            <b>♡</b>
+          </div>
+          <div className="photo-card photo-blue">
+            <span>TAKE THE SCENIC ROUTE</span>
+            <b>↗</b>
+          </div>
+          <span className="collage-doodle">✳</span>
         </div>
       </section>
 
       <section className="ai-feature wrap" id="ai-lab">
         <div className="ai-heading">
-          <p className="eyebrow">A little intelligence. A lot of imagination.</p>
+          <p className="eyebrow">
+            A little intelligence. A lot of imagination.
+          </p>
           <h2>
             The AI Lab<span className="coral">.</span>{" "}
             <span className="new-pill">NEW IDEAS</span>
@@ -167,7 +170,7 @@ export default function Home() {
           </p>
           <a
             className="button button-dark"
-            href="mailto:hello@michellekaplan.dev?subject=The%20AI%20Lab"
+            href="mailto:michellekaplan.dev@gmail.com?subject=The%20AI%20Lab"
           >
             Explore the lab <span>↗</span>
           </a>
@@ -209,44 +212,46 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="about-section wrap section-space" id="about">
-        <div className="about-copy">
-          <p className="eyebrow">Beyond the browser</p>
+      <section
+        className="playground-section wrap section-space"
+        id="playground"
+      >
+        <div className="section-intro">
+          <p className="eyebrow">
+            A collection of curiosities <span>↘</span>
+          </p>
           <h2>
-            A little more
-            <br />
-            human<span className="coral">.</span>
+            The playground<span className="coral">.</span>
           </h2>
           <p>
-            When I’m not exploring what technology can do, I’m probably taking
-            photos, spending time with favorite people, playing with dogs, or
-            finding a new reason to be curious.
+            Experiments, ideas, and little things that make the internet more
+            interesting. Some useful. Some just for fun.
           </p>
-          <Link className="text-link" href="/about">
-            A little more about me <b>↗</b>
-          </Link>
         </div>
-        <div
-          className="photo-collage"
-          aria-label="A collage of things that inspire me"
-        >
-          <div className="photo-card photo-camera">
-            <span>LOOK CLOSER</span>
-            <b>◎</b>
-          </div>
-          <div className="photo-card photo-sun">
-            <span>OUTSIDE IS NICE</span>
-            <b>☼</b>
-          </div>
-          <div className="photo-card photo-dog">
-            <span>GOOD COMPANY</span>
-            <b>♡</b>
-          </div>
-          <div className="photo-card photo-blue">
-            <span>TAKE THE SCENIC ROUTE</span>
-            <b>↗</b>
-          </div>
-          <span className="collage-doodle">✳</span>
+        <div className="experiment-grid">
+          {experiments.map((item) => (
+            <a
+              className={`experiment-card ${item.className}`}
+              href={item.href}
+              key={item.number}
+            >
+              <div className="card-top">
+                <span>{item.number} / EXPERIMENT</span>
+                <span className="card-arrow">↗</span>
+              </div>
+              <div className="card-art" aria-hidden="true">
+                <span>{item.symbol}</span>
+              </div>
+              <div className="card-bottom">
+                <p className="card-tag">{item.tag}</p>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+                <span className="text-link">
+                  Explore <b>↗</b>
+                </span>
+              </div>
+            </a>
+          ))}
         </div>
       </section>
 

@@ -10,7 +10,7 @@ export function SiteFooter() {
         </h2>
         <p>The old work deserves a home, too.</p>
         <a
-          href="https://github.com/michellekaplan7/portfolio"
+          href="https://github.com/michellekaplan7"
           target="_blank"
           rel="noreferrer"
           className="footer-link"
