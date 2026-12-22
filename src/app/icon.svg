@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="mk">
+  <circle cx="32" cy="32" r="32" fill="#22211f" />
+  <circle cx="32" cy="32" r="28.5" fill="none" stroke="#f06b4f" stroke-opacity="0.35" stroke-width="1.5" />
+  <text
+    x="31.1"
+    y="32"
+    dy="0.36em"
+    text-anchor="middle"
+    font-family="Helvetica Neue, Arial, sans-serif"
+    font-size="28"
+    font-weight="800"
+  ><tspan fill="#f7f5ef">m</tspan><tspan fill="#f06b4f" dx="-0.8">k</tspan></text>
+</svg>
